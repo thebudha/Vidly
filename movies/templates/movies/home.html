@@ -1,0 +1,9 @@
+{% extends 'movies/base.html' %}
+
+{% block content %}
+  <div class="py-5">
+    <h1 class="display-5 fw-bold">Vidly</h1>
+    <p class="lead">Browse the movie catalog and explore the API.</p>
+    <a class="btn btn-primary" href="{% url 'movies_index' %}">View movies</a>
+  </div>
+{% endblock %}

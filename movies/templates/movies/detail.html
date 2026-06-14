@@ -1,0 +1,12 @@
+{% extends 'movies/base.html' %}
+
+{% block content %}
+  <h1>{{ movie.title }}</h1>
+  <ul class="list-group">
+    <li class="list-group-item"><strong>Genre:</strong> {{ movie.genre }}</li>
+    <li class="list-group-item"><strong>Release year:</strong> {{ movie.release_year }}</li>
+    <li class="list-group-item"><strong>Stock:</strong> {{ movie.number_in_stock }}</li>
+    <li class="list-group-item"><strong>Daily rate:</strong> {{ movie.daily_rate }}</li>
+    <li class="list-group-item"><strong>Created:</strong> {{ movie.date_created }}</li>
+  </ul>
+{% endblock %}
